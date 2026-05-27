@@ -1,0 +1,49 @@
+﻿<Page x:Class="ShootAndKrol.view.AuthorPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+            <Button Content="Добавить книгу"
+                    Click="AddBook_Click"
+                    Height="35"
+                    Width="150"/>
+        </StackPanel>
+        <ListView Grid.Row="1"
+                  x:Name="BooksList">
+            <ListView.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel/>
+                </ItemsPanelTemplate>
+            </ListView.ItemsPanel>
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderThickness="1"
+                            Width="220"
+                            Padding="10">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Title}"
+                                       FontSize="18"
+                                       FontWeight="Bold"/>
+                            <TextBlock Text="{Binding GenreName}"/>
+                            <TextBlock Text="{Binding FreezeText}"
+                                       Foreground="Red"/>
+                            <Button Content="Редактировать"
+                                    Tag="{Binding}"
+                                    Click="Edit_Click"
+                                    Height="30"/>
+                            <Button Content="Оспорить заморозку"
+                                    Tag="{Binding}"
+                                    Click="Appeal_Click"
+                                    Height="30"/>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</Page>

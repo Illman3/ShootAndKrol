@@ -1,0 +1,23 @@
+﻿<Window x:Class="ShootAndKrol.view.AuthWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AuthWindow" Height="450" Width="800">
+
+    <Grid>
+
+        <StackPanel VerticalAlignment="Center">
+
+            <TextBox x:Name="LoginBox" Height="30"/>
+            <PasswordBox x:Name="PasswordBox" Height="30"/>
+
+            <TextBox x:Name="EmailBox" Height="30"/>
+            <TextBox x:Name="NickBox" Height="30"/>
+
+            <Button Content="Login" Click="Login_Click" Height="35"/>
+            <Button Content="Register" Click="Register_Click" Height="35"/>
+
+        </StackPanel>
+
+    </Grid>
+
+</Window>

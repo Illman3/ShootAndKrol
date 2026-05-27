@@ -1,0 +1,21 @@
+﻿<Page x:Class="ShootAndKrol.view.EditBookPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid>
+
+        <StackPanel VerticalAlignment="Center">
+            <TextBox x:Name="TitleBox"
+                     Height="30"/>
+            <TextBox x:Name="DescriptionBox"
+                     Height="80"
+                     AcceptsReturn="True"/>
+            <TextBox x:Name="ContentBox"
+                     Height="200"
+                     AcceptsReturn="True"/>
+            <Button Content="Сохранить"
+                    Height="35"
+                    Click="Save_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>

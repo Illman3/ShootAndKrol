@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5a830e04904d40b6aa1685a618a2f461" Name="Diagram1">
+        <EntityTypeShape EntityType="BibliaModel.Books" Width="1.5" PointX="5.25" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.Complaints" Width="1.5" PointX="7.5" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.Genres" Width="1.5" PointX="7.5" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.ReadingLists" Width="1.5" PointX="10.5" PointY="8.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.Reviews" Width="1.5" PointX="10.5" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.RoleRequests" Width="1.5" PointX="5.25" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.Roles" Width="1.5" PointX="0.75" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.UnfreezeRequests" Width="1.5" PointX="10.5" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BibliaModel.Users" Width="1.5" PointX="3" PointY="8.75" IsExpanded="true" />
+        <AssociationConnector Association="BibliaModel.FK__Books__AuthorId__68487DD7" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__Complaint__BookI__7F2BE32F" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__ReadingLi__BookI__7A672E12" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__Reviews__BookId__74AE54BC" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__UnfreezeR__BookI__0A9D95DB" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__Complaint__Revie__00200768" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__Complaint__UserI__7E37BEF6" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__ReadingLi__UserI__797309D9" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__Reviews__UserId__73BA3083" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__RoleReque__UserI__04E4BC85" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__Users__RoleId__6383C8BA" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.FK__UnfreezeR__UserI__09A971A2" ManuallyRouted="false" />
+        <AssociationConnector Association="BibliaModel.BookGenres" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
